@@ -1,5 +1,1 @@
-*.class
-target/
-.env
-.idea/
-*.log
+*
